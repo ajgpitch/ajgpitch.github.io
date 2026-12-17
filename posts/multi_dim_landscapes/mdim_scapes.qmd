@@ -22,12 +22,18 @@ It was my first grant application and it took a lot of my time.
 # Theo moves forward
 In the meantime, the Theo Platform has moved on a great deal. 
 We are now on v1.6.
-I won't attempt here to summarise the new features.
+I won't attempt here to summarise all the new features.
 You can read about these here [Theo](https://firstprinciples.com/theo/).
 In this post I will showcase the move from Python script files to Jupyter notebooks,
 running in a Sandbox.
 **For QuTiP users**, this means that one can run Python that imports `qutip` natively within the platform.
 The other feature I am using extensively, but implicity, is the auto-selection of LLM.
-The Theo agent now has a very wide range of models.
+The Theo agent now has a very wide range of models and more can be added. 
+The selection available can be customised.
+In automatic mode, the agent then uses the model most appropriate for the task.
+For instance, one better for coding, another for deep thinking, and maybe another for quick questions.
+It is not really clear to me which models are being used for what,
+but it is clear that simple queries are answered quickly whereas involved questions and tasks take longer to answer.
+
 
 
