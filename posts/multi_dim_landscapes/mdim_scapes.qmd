@@ -1,0 +1,33 @@
+---
+title: "Multi-dimensional landscapes"
+author: "Alexander Pitchford"
+date: "2026-12-18"
+page-layout: article
+categories: [FirstPrinciples, QuTiP, Theo Platform]
+code-tools: true
+filters:
+  - include-code-files
+---
+
+# Grant application hiatus
+Apologies for the unexpected hiatus
+-- I ended up spending an awful lot of time preparing a bid for a UKRI funding call.
+I won't go into the details here, but Theo was very helpful with aligning the bid to the call
+and many other aspects of the preparation.
+The proposed project involves working closely with FirstPrinciples and the UK [National Quantum Computing Centre](https://www.nqcc.ac.uk/).
+Related to this, Simon Cross and I had opportunity to visit NQCC and meet with Prof. Gerard Milburn.
+We also had a tour of the facility and we gave a seminar on QuTiP.
+It was my first grant application and it took a lot of my time.
+
+# Theo moves forward
+In the meantime, the Theo Platform has moved on a great deal. 
+We are now on v1.6.
+I won't attempt here to summarise the new features.
+You can read about these here [Theo](https://firstprinciples.com/theo/).
+In this post I will showcase the move from Python script files to Jupyter notebooks,
+running in a Sandbox.
+**For QuTiP users**, this means that one can run Python that imports `qutip` natively within the platform.
+The other feature I am using extensively, but implicity, is the auto-selection of LLM.
+The Theo agent now has a very wide range of models.
+
+
